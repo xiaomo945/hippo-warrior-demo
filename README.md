@@ -10,6 +10,7 @@ Guide kind-hearted little hippo **Pip (阿噗)** across a bright hand-painted sa
 
 ## Download the Free Portable Demo (39.01 MB, Windows 64-bit)
 - **[Download `HippoWarrior_Windows_Demo_v0.2.zip` (`v0.2-demo` Release)](https://github.com/xiaomo945/hippo-warrior-demo/releases/tag/v0.2-demo)**
+- **[Join the Steam Launch Waitlist (`$9.99 USD` / `¥36 CNY`)](https://tryouraitools.com/games/hippo-warrior-arpg/?utm_source=github&utm_medium=demo_readme&utm_campaign=hippo_warrior_v02)**
 
 ### Quick Start (Zero Install)
 1. Download and unzip `HippoWarrior_Windows_Demo_v0.2.zip` anywhere (no C: drive clutter).
