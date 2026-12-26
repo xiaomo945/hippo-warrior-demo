@@ -4,19 +4,21 @@
 
 > **Studio / Brand**: 飞翔的河马 (Flying Hippo Studio / 河北雄安飞翔的河马科技有限公司)
 > **Genre**: 2.5D Watercolor Savanna Action-Brawler & Loot-Hunting ARPG (Godot 4.8)
-> **Quality Gate**: Sprint 10 (`v0.3-demo`) - QA v14 Final Release PASS (0 P0 / 0 P1), UI/UX 9.62/10
+> **Quality Gate**: Sprint 11 (`v0.3-demo`, commit `f0d3b49`) - QA v14 Final Release PASS (0 P0 / 0 P1), 100% SIL OFL Embedded Noto Sans SC (`MSYH:[]`, Linux/Steam Deck glyph-complete)
 > **Full Release Plan**: Steam (`$9.99 USD` / `¥36 CNY`, zero microtransactions)
 
 Guide kind-hearted little hippo **Pip (阿噗)** across a bright hand-painted savanna in a 5-Act Hero's Journey, 3 vibrant biomes, and 4 puzzle dungeons.
 
-## Download the Free Portable Demo (39.60 MB, Windows 64-bit)
-- **[Download `HippoWarrior_Windows_Demo_v0.3.zip` (`v0.3-demo` Latest Release)](https://github.com/xiaomo945/hippo-warrior-demo/releases/tag/v0.3-demo)**
+## Download the Free Portable Demo (Sprint 11, SIL OFL Fonts)
+- **[Windows 64-bit Portable (`HippoWarrior_Windows_Demo_v0.3.zip`, 40.43 MB)](https://github.com/xiaomo945/hippo-warrior-demo/releases/download/v0.3-demo/HippoWarrior_Windows_Demo_v0.3.zip)**
+- **[HTML5 Web Build (`HippoWarrior_Web_HTML5_v0.3.1.zip`, 13.67 MB)](https://github.com/xiaomo945/hippo-warrior-demo/releases/download/v0.3-demo/HippoWarrior_Web_HTML5_v0.3.1.zip)**
 - **[Watch / Download 60fps Live Walk-Cycle & Combat Clip (`s10_live_walk_cycle_60fps.mp4`, 15.9 MB)](https://github.com/xiaomo945/hippo-warrior-demo/releases/download/v0.3-demo/s10_live_walk_cycle_60fps.mp4)**
+- **[Release Page (`v0.3-demo` Latest)](https://github.com/xiaomo945/hippo-warrior-demo/releases/tag/v0.3-demo)**
 - **[Join the Steam Launch Waitlist (`$9.99 USD` / `¥36 CNY`)](https://tryouraitools.com/games/hippo-warrior-arpg/?utm_source=github&utm_medium=demo_readme&utm_campaign=hippo_warrior_v03)**
 
 ### Integrity Check (SHA-256)
-- `HippoWarrior_Windows_Demo_v0.3.zip`: `41,520,948 bytes`
-- `SHA-256`: `DE9F987DBB90035B0DCCE1C4E5B99E914D2EF242B5EA952115AF8E4BF053BF53`
+- `HippoWarrior_Windows_Demo_v0.3.zip`: `42,393,965 bytes` | `SHA-256`: `683C77015FC448D5610612824E657E966BF69046876B8584FD4A3C1D8E7B9261`
+- `HippoWarrior_Web_HTML5_v0.3.1.zip`: `14,330,988 bytes` | `SHA-256`: `2D7CC4A3750F816A211B1806CD89D64073B76F06E399DA3891C34E523E43F9B6`
 
 ### Quick Start (Zero Install)
 1. Download and unzip `HippoWarrior_Windows_Demo_v0.3.zip` anywhere (no C: drive clutter).
@@ -24,7 +26,9 @@ Guide kind-hearted little hippo **Pip (阿噗)** across a bright hand-painted sa
 3. *SmartScreen note*: Because this indie preview demo is unsigned, click **More info -> Run anyway** if Windows prompts you.
 4. Supports Mouse/Keyboard and XInput / Steam Deck controllers (`EN` / `ZH` bilingual UI).
 
-## What's New in v0.3 (Sprint 10)
+## What's New in v0.3 (Sprint 11 Font Compliance + Sprint 10 Polish)
+- **100% SIL OFL Embedded Noto Sans SC (`MSYH:[]`)**: Replaces system font dependencies to guarantee crisp CJK rendering on Linux, Steam Deck, and fresh Windows installs.
+- **HTML5 Web Demo Build Added (`HippoWarrior_Web_HTML5_v0.3.1.zip`)**: Ready for browser deployment alongside the portable Windows build.
 - **Clean Combat & Collapsible Hover UI**: Zero intrusive loot popups during active brawls, crisp tooltip comparisons, and polished bilingual EN/ZH HUD.
 - **Refreshed 2.35:1 Watercolor Cutscenes & Two-Page Chronicle (`[J]`)**: Updated storybook art, pop-out portraits, and Truth-vs-Bribe narrative moments.
 - **60fps Walk-Cycle & Combat Polish**: Verified across desktop and controller playtests (zero P0/P1 defects).
